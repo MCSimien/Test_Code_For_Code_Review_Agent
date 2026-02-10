@@ -37,3 +37,8 @@ def isPalindrome2(inputString: int):
     backwards = inputClean[::-1]
     return inputClean == backwards
 
+def doTheMath(input:int)->None:
+    print(f'Multiply {input * 2}')
+    print(f'Divide {input / 2}')
+    print(f'Power {input ** 2}')
+
